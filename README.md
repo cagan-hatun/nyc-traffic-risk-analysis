@@ -20,7 +20,7 @@ incident reporting.
 | Prophet | MAPE | **13.1%** |
 | K-Means | k | **3** (Low / Medium / High risk) |
 
-## 🏗️ System Architecture
+## System Architecture
 
 ```
 React (PWA)  ←→  Spring Boot (8080)  ←→  FastAPI (8000)
