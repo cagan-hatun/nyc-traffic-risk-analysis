@@ -1,0 +1,4 @@
+Asama,Feature Sayisi,F1,ROC-AUC,Sorun
+v1 (leaky),11,1.0,--,Label leakage
+v2 (kismi temizlik),7,0.87,--,unique_arac_tipi riskli
+v3 final (temiz),6,0.75,0.85,"Temiz, bagimsiz"

@@ -1,0 +1,6 @@
+Metric,Model A (class_weight),Model B (SMOTE)
+F1 (macro),0.8747,0.8629
+ROC-AUC,0.949,0.9496
+PR-AUC,0.8648,0.8515
+Precision (Tehlikeli),0.7805,0.7219
+Recall (Tehlikeli),0.8366,0.8824

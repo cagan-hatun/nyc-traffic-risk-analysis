@@ -1,0 +1,40 @@
+# GİZLİ BİLGİLER
+.env
+*.env
+
+# MODEL DOSYALARI
+models/
+*.pkl
+
+# PYTHON
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# JAVA / MAVEN
+target/
+*.class
+*.jar
+*.war
+
+# NODE
+node_modules/
+build/
+frontend/build/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# OUTPUT GÖRSELLERİ
+output*.png
+
+# FRONTEND (kendi git repo'su var)
+frontend/

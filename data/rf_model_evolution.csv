@@ -1,0 +1,4 @@
+Aşama,Feature,F1 (class_weight),F1 (SMOTE),ROC-AUC (cw),Kazanan
+Aşama 1: Tüm Feature (Leaky),11,1.0,1.0,1.0,class_weight
+Aşama 2: Yarı-Clean,7,0.8747,0.8629,0.949,class_weight
+Aşama 3: Final (Saf Bağımsız),6,0.7652,0.7781,0.8812,SMOTE

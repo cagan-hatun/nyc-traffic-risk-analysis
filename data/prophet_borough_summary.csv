@@ -1,0 +1,6 @@
+borough,total_records,avg_daily,MAE,MAPE
+Bronx,44025,28.3,5.1,20.14
+Brooklyn,96174,61.9,9.42,17.5
+Manhattan,49902,32.1,4.98,19.01
+Queens,73777,47.5,6.56,16.47
+Staten Island,11220,7.2,2.31,41.46

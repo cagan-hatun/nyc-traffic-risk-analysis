@@ -1,0 +1,6 @@
+Metric,Model A (class_weight),Model B (Manual SMOTE)
+F1 (macro),1.0,1.0
+ROC-AUC,1.0,1.0
+PR-AUC,1.0,1.0
+Precision (Tehlikeli),1.0,1.0
+Recall (Tehlikeli),1.0,1.0

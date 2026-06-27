@@ -1,0 +1,5 @@
+Feature,v1 (Sezgisel),v2 (RF-Informed),RF Importance (Aşama 2),Değişim
+kaza_sayisi,0.35,0.5,0.468,+15pp
+log(toplam_siddet),0.15,0.35,0.299,+20pp
+ort_siddet,0.3,0.1,0.015,-20pp
+gece_orani,0.2,0.05,0.003,-15pp

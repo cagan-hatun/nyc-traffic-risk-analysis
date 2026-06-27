@@ -1,0 +1,9 @@
+Metrik,Walaa et al. 2026,Bu Calisma,Fark / Yorum
+Silhouette,0.565,0.256,"0.309 dusuk — NYC 124x daha buyuk veri, cografik ortusme artar"
+Davies-Bouldin,0.439,1.373,0.934 yuksek — Daha fazla kume ici varyasyon beklenir
+Calinski-Harabasz,2121.3,1141.9,979.4 dusuk — Buyuk heterojen veri setinde CH dusme egilimindedir
+k (kume sayisi),3,3,Esit — Ayni metodoloji
+Veri Boyutu,"2,972 kaza","368,253 kaza",NYC 124x daha buyuk — istatistiksel guc yuksek
+Cografya,Los Angeles,New York City (5 ilce),"NYC cok ilceli, LA tek sehir merkezi"
+Zaman Araligi,2023 (1 yil),2022-2026 (4 yil),"NYC 4 yillik trend, LA tek yil snapshot"
+Yontem,Danger Score + KMeans,Danger Score + KMeans,"Ayni metodoloji, farkli olcek ve cografya"
